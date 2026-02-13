@@ -1,0 +1,8 @@
+{
+  "title": "Mutable Default Argument Pitfall",
+  "hook": "What happens when you use a mutable default argument in a function? You might be surprised!",
+  "wrong_code": "def append_to_list(value, my_list=[]):\n    my_list.append(value)\n    return my_list\n\nprint(append_to_list(1))  # Output: [1]\nprint(append_to_list(2))  # Output: [1, 2]",
+  "fixed_code": "def append_to_list(value, my_list=None):\n    if my_list is None:\n        my_list = []\n    my_list.append(value)\n    return my_list\n\nprint(append_to_list(1))  # Output: [1]\nprint(append_to_list(2))  # Output: [2]",
+  "explanation": "Using a mutable default argument like a list can lead to unexpected behavior because the same list is used across multiple function calls. Instead, use None and initialize the list inside the function.",
+  "cta": "Can you spot other common pitfalls in Python?"
+}

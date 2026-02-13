@@ -1,0 +1,20 @@
+# python cache
+__pycache__/
+_pycache__/
+*.pyc
+
+# virtual env
+shortai2/
+shortsai/
+venv/
+.env/
+
+# audio/video outputs
+assets/*.wav
+videos/
+thumbnails/
+output/
+
+# secrets
+credentials.json
+token.json

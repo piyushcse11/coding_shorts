@@ -1,0 +1,7 @@
+[
+  "default_argument_evaluation",
+  "is_vs_equal",
+  "string_formatting_bug",
+  "mutable_set_iteration",
+  "comparison_chaining_bug"
+]

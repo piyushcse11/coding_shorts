@@ -1,0 +1,150 @@
+{
+  "This Python Mistake Breaks Code \u274c | Why does 'a == b' return True but 'a is b' returns False?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Bug Wastes Hours \ud83d\udea8 | Did you know True acts like 1 in Python? \ud83e\udd2f": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Mistake Breaks Code \ud83d\udd25 | Why does list.sort() return None instead of the sorted list?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Bug Wastes Hours \ud83d\ude31 | Why does 0.1 + 0.2 NOT equal 0.3 in Python?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Bug Wastes Hours \ud83d\ude31 | Why does this if statement always fail even when it looks right?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Mistake Breaks Code \ud83d\ude31 | Why does range(5) only go up to 4, not 5?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \u274c | Why does your input check always fail, even when the user t": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Line Will Fool You \u26a0\ufe0f | Did modifying one list also change another?!": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Output Will Shock You \ud83d\udd25 | Why does `[[]] * 3` mess up your list in Python?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \u274c | Ever wondered why `[[]] * 3` ruins your Python list?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Interview Trap Is Brutal \ud83d\udea8 | Did you know zip() can silently drop your data?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Mistake Breaks Code \u26a0\ufe0f | Why does enumerate sometimes give the wrong index in Pytho": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \ud83d\udea8 | Ever wonder why naming a variable 'list' breaks your Python": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \ud83d\udea8 | Why does your file stay open even after reading it?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Bug Wastes Hours \u26a0\ufe0f | Ever mixed f-strings with format() and got weird results?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Output Will Shock You \ud83d\ude31 | Why doesn't your function run when using 'and' or 'or'?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \ud83d\ude31 | Why does this Python function remember old values unexpecte": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Output Will Shock You \ud83d\ude31 | Why does this Python function keep growing its list unexp": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Interview Trap Is Brutal \ud83d\ude31 | Why do all your lambdas return the SAME number in a lo": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Line Will Fool You \ud83d\udea8 | Did you know copying a list of lists doesn\u2019t create a real c": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \ud83d\ude31 | Why does this Python generator work once and then just stop": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \u26a0\ufe0f | What happens if you replace return with yield in a functio": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Line Will Fool You \u26a0\ufe0f | Did you know just accessing a dict key can silently add new": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Mistake Breaks Code \ud83d\udea8 | Why does my Python dict change even if I never modify it?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Output Will Shock You \ud83d\udd25 | Ever wondered why global variables can break your functio": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Bug Wastes Hours \u26a0\ufe0f | Ever wondered why removing items in a loop skips some element": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Output Will Shock You \ud83d\udd25 | Ever wondered why changing a set while looping crashes yo": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \u274c | Did you know 1 < 2 < 3 behaves differently than you think i": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Line Will Fool You \ud83d\ude31 | Think 1 < 2 < 3 always works in Python? Think again!": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Output Will Shock You \u26a0\ufe0f | Why does 1 < x < 5 sometimes give weird results?": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Mistake Breaks Code \ud83d\udd25 | Did you know `1 < 2 < 3` is not the same as `1 < 2 and 2 < ": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Line Will Fool You \u26a0\ufe0f | Did you know this common chained comparison can silently fa": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Trick Feels Illegal \ud83d\ude31 | Did you know your dict might not keep order the way you exp": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Mistake Breaks Code \ud83d\udd25 | Ever wonder why dict.update() sometimes overwrites your dat": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Mistake Breaks Code \u274c | Why does Python run else even when the for loop completes s": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Interview Trap Is Brutal \ud83d\udea8 | Ever wondered why your Python closure always uses the ": {
+    "used": 1,
+    "wins": 0
+  },
+  "This Python Line Will Fool You | Ever wonder why your else block in try-except runs only some": {
+    "used": 1,
+    "wins": 0
+  }
+}
